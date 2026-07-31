@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buscador de Repositórios GitHub</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="app-shell">
+        <section class="card search-card" aria-label="Busca de repositórios">
+          <h1>Buscador de repositórios no GitHub</h1>
+          <p>
+            Digite um termo e pressione Enter para encontrar repositórios
+            populares.
+          </p>
+          <input
+            class="search-input"
+            type="text"
+            placeholder="Ex.: javascript"
+            data-search-input
+            autocomplete="off"
+          />
+        </section>
+
+        <section class="card results-card" aria-live="polite">
+          <div class="results-header is-hidden" data-results-header>
+            <h2>Resultados</h2>
+            <p class="helper-text">
+              Repositórios encontrados com base na busca.
+            </p>
+          </div>
+          <div class="state-message" data-status-message></div>
+          <div data-results-container></div>
+        </section>
+      </div>
+    </main>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>

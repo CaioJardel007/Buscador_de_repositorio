@@ -1,0 +1,182 @@
+:root {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --panel: #111827;
+  --panel-alt: #1f2937;
+  --text: #f9fafb;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --border: rgba(255, 255, 255, 0.08);
+  --shadow: 0 20px 45px rgba(15, 23, 42, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #020617, var(--bg));
+  color: var(--text);
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.app-shell {
+  width: min(100%, 700px);
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.search-card {
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.search-card h1 {
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+}
+
+.search-card p {
+  margin: 0 0 16px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: var(--panel-alt);
+  color: var(--text);
+  font-size: 16px;
+}
+
+.search-input:focus {
+  outline: 2px solid var(--accent);
+
+}
+
+.results-card {
+  padding: 24px;
+}
+
+.results-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.helper-text {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.state-message {
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(148, 163, 184, 0.08);
+  color: var(--muted);
+  text-align: center;
+}
+
+.is-hidden {
+  display: none;
+}
+
+.results-list {
+  display: grid;
+  gap: 15px;
+}
+
+.repo-card {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+}
+
+.repo-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.repo-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.repo-title {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.repo-title a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.repo-title a:hover {
+  color: var(--accent);
+}
+
+.repo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 8px;
+}
+
+.repo-description {
+  margin: 0 0 8px;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+.repo-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 640px) {
+  .search-card,
+  .results-card {
+    padding: 18px;
+  }
+
+  .repo-card {
+    flex-direction: column;
+  }
+
+  .repo-avatar {
+    width: 40px;
+    height: 40px;
+  }
+}
